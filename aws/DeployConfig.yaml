@@ -1,0 +1,8 @@
+repository: https://github.com/saisuryakat/config-repo
+config:
+  paths:
+    - ${physicalEnvironment}/${opsrepo_folder}/${logicalEnv}/orders-api-v1.yaml
+    - ${physicalEnvironment}/${opsrepo_folder}/${logicalEnv}-v1.yaml
+    - ${physicalEnvironment}/${opsrepo_folder}/${logicalEnv}/${logicalEnv}-v1.yaml
+    - ${physicalEnvironment}/${opsrepo_folder}/${logicalEnv}/common-v1.yaml
+    - ${physicalEnvironment}/common-api-v1.yaml
